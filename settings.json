@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name":CreeperMan2014",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "CreeperMan2014",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "EsportsClub-O9n5.aternos.me",
+    "port": 35134,
     "version": "",
     "try-creative": false
   },
@@ -28,11 +28,11 @@
     },
     "chat-messages": {
       "enabled": true,
-      "repeat": true,
+      "repeat": False,
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Slobos!",
+        "Hello If u Like this server Keep Playing because i get lonely!",
         "I like to play Minecraft!"
       ]
     },
